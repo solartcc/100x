@@ -1,0 +1,23 @@
+{
+  "name": "100x",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Find expensive work you can remove. Check the evidence and rank proposals before changing code.",
+  "author": {
+    "name": "solartcc"
+  },
+  "repository": "https://github.com/solartcc/100x",
+  "keywords": ["optimization", "performance", "latency", "cost", "profiling"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "100x",
+    "shortDescription": "Find work to eliminate and verify the upside.",
+    "longDescription": "Trace an end-to-end metric, challenge assumptions and compare the strongest ideas against primary evidence. Get a ranked plan with costs, risks and measurements before approving edits.",
+    "developerName": "solartcc",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": [
+      "Use $100x:100x to cut CI time without losing test coverage. Give me a ranked plan first."
+    ]
+  }
+}
