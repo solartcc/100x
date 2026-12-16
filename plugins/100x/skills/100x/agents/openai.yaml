@@ -1,0 +1,7 @@
+interface:
+  display_name: "100x"
+  short_description: "Find work to eliminate and verify the upside"
+  default_prompt: "Use $100x:100x to find what we can remove from the critical path. Check the evidence and stop with a ranked plan before editing."
+
+policy:
+  allow_implicit_invocation: false
